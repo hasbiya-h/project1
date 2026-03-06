@@ -1,0 +1,19 @@
+<h3>Trade History</h3>
+
+<table>
+
+<tr>
+<th>Price</th>
+<th>Amount</th>
+<th>Time</th>
+</tr>
+
+<tr *ngFor="let trade of trades">
+
+<td>{{trade.price}}</td>
+<td>{{trade.amount}}</td>
+<td>{{trade.time}}</td>
+
+</tr>
+
+</table>
